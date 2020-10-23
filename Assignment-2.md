@@ -1,0 +1,13 @@
+Welcome to the Multi-Threading-in-Operating-Systems wiki!
+https://github.com/dhloading/Multi-Threading-in-Operating-Systems/wiki/_new
+Devin Hamilton
+Professor Sayed
+CIS
+22 October 2020
+Multithreading
+This project is about the actions of multithreading in operating systems. This can be in any cpu like a computer phone or tablet. It sounds confusing but when you actually sit down and learn how it works it is a pretty simple concept and it is very helpful in many ways you would not know.
+
+Multithreading allows us to do parallel computing efficiently. It has our cpu handle multiple things at one time. All of our devices run through a cpu which basically processes instructions within itself. Each action we give the cpu is kept in a thread and you don’t want to overload too many actions onto one thread. With each request it interrupts the actions going on in the thread itself. Instead of waiting for each individual action to finish, multithreading switches the action to a separate thread so they can finish simultaneously which can save a lot of time. This is very important to many computer programs and other electronic devices that have several actions going on at one time. Your computer can do several different tasks at once but the actual program has very limited things it can do at one time.
+When you first load a program it is first loaded and given an address space in the main memory from your hard disk. After being loaded into the memory it is then moved to an available cpu. When it is moved to the cpu it does the actions in the order they were put in. It will execute each line sequentially by the order it was put into. The program counter keeps track of which actions are being performed. The program counter represents part of an execution context which is the current state of a running process. It includes data of what action the cpu is currently executing. You can have several execution contexts in a single program. We refer to these execution contexts in an abstract data structure called a thread. A process can have one or more threads and can execute simultaneously on multiprocessor and multicore systems. Threads can execute different sections of the program. Threads are better options than processes because they almost all the time consume less memory than a new processor.
+
+Overall multithreading is a way more efficient than multiprocessing. It takes up way less space and allows us to complete several tasks in a program at one time. Even though there are some drawbacks to multithreading like having to worry about the synchronization of the threads the benefits out way the drawbacks by far.
